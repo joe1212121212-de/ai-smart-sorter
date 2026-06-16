@@ -129,7 +129,7 @@ if run_sorting:
                 moved_count += 1
                 
         st.success(f"Successfully moved {moved_count} files into your custom folders.")
-        st.rerun().    
+        st.rerun()    
 
 
 
